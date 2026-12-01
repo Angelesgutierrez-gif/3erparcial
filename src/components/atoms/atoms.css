@@ -1,0 +1,9 @@
+.avatar { border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.avatar--initials { display: flex; align-items: center; justify-content: center; background: #4b5563; color: #fff; font-weight: 700; }
+.text--title { font-size: 15px; font-weight: 700; color: #374151; }
+.text--caption { font-size: 11px; color: #6b7280; }
+.text--body { font-size: 16px; color: #4b5563; }
+.badge { position: absolute; top: -4px; right: -4px; min-width: 14px; height: 14px; padding: 0 3px; border-radius: 7px; background: #ef4444; color: #fff; font-size: 9px; display: flex; align-items: center; justify-content: center; }
+.btn { border: none; cursor: pointer; font-weight: 700; font-size: 14px; border-radius: 12px; padding: 10px 32px; color: #fff; }
+.btn--danger { background: #ef4444; box-shadow: 0 4px 10px rgba(239, 68, 68, .35); }
+.btn--danger:active { transform: scale(.97); }

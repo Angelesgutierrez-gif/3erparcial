@@ -1,0 +1,9 @@
+.user-info { display: flex; flex-direction: column; gap: 2px; }
+.bell { position: relative; background: none; border: none; cursor: pointer; color: #374151; padding: 4px; display: flex; }
+.menu-item { display: flex; align-items: center; gap: 12px; width: 100%; background: none; border: none; cursor: pointer; padding: 12px 10px; text-align: left; }
+.menu-item__icon { display: flex; color: #4b5563; }
+.menu-item__label { flex: 1; }
+.menu-item__trailing { display: flex; color: #6b7280; }
+.menu-item:active { background: #f3f4f6; }
+.nav-item { background: none; border: none; cursor: pointer; color: #374151; padding: 6px; display: flex; }
+.nav-item--active { color: #22c55e; }
